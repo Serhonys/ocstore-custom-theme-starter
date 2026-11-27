@@ -1,0 +1,14 @@
+/* Ваш кастомный CSS для темы mytheme */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+}
+
+.header {
+  background: #2c3e50;
+  color: white;
+  padding: 1rem 0;
+}
+
+/* Добавьте свои стили здесь */
